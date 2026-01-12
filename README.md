@@ -1,6 +1,6 @@
 # Tic Tac Toe (Crow + React)
 
-This project is modified from my previous project Reversi. Some repeated code (for example, directions) does not have meaning in the game of tic tac toe.
+This project is modified from my previous project Reversi. Some code (for example, directions) does not have meaning in the game of tic tac toe. The reason those code are still there becuase delteing them may cause something to crush. 
 
 ## Requirements
 - Crow
