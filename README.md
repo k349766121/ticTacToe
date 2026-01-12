@@ -11,7 +11,8 @@ This project is modified from my previous project Reversi. Some repeated code (f
 2) Build the backend:
    - `make clean`
    - `make`
-3) Start the frontend:
+3) ./program
+4) Start the frontend:
    - `cd ..`
    - `npm install`
    - `npm run dev`
